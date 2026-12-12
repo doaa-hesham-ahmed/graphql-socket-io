@@ -1,0 +1,33 @@
+query {
+    user(id: "1234") {
+        id
+        username
+        email
+        password
+        isVerified
+        age
+    }
+}
+
+mutation {
+    addPost(content: "post one") {
+        id
+        content
+        user {
+            id
+            username
+        }
+    }
+    updatePost(id: "1234", content: "updated post") {
+        id
+        content
+        user {
+            id
+            username
+        }
+    }
+    deletePost(id: "1234") {
+        id
+        content
+    }
+}
